@@ -8,7 +8,7 @@ Prototipo en three.js de un robot articulado que baila siguiendo una coreografí
 **Vídeo de demostración:** [enlace al vídeo](PON_AQUI_EL_ENLACE)
 **Código en CodeSandbox:** [enlace al sandbox](https://codesandbox.io/p/sandbox/d7stz8)
 
-![Gif del robot bailarín](gif_robot.webm)
+![Captura del robot bailarín](captura_robot.webm)
 
 ---
 
