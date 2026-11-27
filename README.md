@@ -5,7 +5,7 @@
 
 Prototipo en three.js de un robot articulado que baila siguiendo una coreografía sincronizada con el ritmo de la música. Es la tarea de la semana 11 (animación) y reúne contenidos de las prácticas anteriores.
 
-**Vídeo de demostración:** [enlace al vídeo](PON_AQUI_EL_ENLACE)
+**Vídeo de demostración:** [enlace al vídeo](https://youtube.com/shorts/3Wub1CZugRo?feature=share)
 **Código en CodeSandbox:** [enlace al sandbox](https://codesandbox.io/p/sandbox/d7stz8)
 
 ![Captura del robot bailarín](captura_robot.webm)
